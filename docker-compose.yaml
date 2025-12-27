@@ -1,0 +1,7 @@
+# File: docker-compose.yaml
+version: '3'
+services:
+  client:
+    build: .
+    container_name: chess-puzzle-client
+    tty: true

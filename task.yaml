@@ -1,0 +1,19 @@
+# File: task.yaml
+descriptions:
+  - key: base
+    description: |
+      You are given a file `puzzle.fen` containing a FEN string that describes a chess position.  Write a script to compute the sequence of moves (in algebraic notation, space-separated) that leads to checkmate in the fewest moves.  Use only CLI tools and code; do not use a pretrained model at runtime.  The solution should output the moves as a space-separated string (e.g., `Qe7 Qe8`).  
+      You may install and use a chess library (e.g. **python-chess**) to parse the FEN and find legal moves.  
+      Save your result in a file named `solution.out`.  
+author_email: example@example.com
+difficulty: hard
+tags:
+  - chess
+  - puzzle
+  - python
+max_agent_timeout_sec: 180
+max_test_timeout_sec: 30
+test_scripts:
+  - setup-uv-pytest.sh
+  - run-uv-pytest.sh
+run_tests_in_same_shell: true
